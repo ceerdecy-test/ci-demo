@@ -17,7 +17,7 @@ defaults:
 jobs:
   lint:
     name: go vet / gofmt / staticcheck
-    runs-on: novita-scale-set
+    runs-on: novita-ubuntu-24.04
     steps:
       - name: Show runner
         working-directory: ${{ github.workspace }}
@@ -48,7 +48,7 @@ jobs:
 
   test:
     name: go test
-    runs-on: novita-scale-set
+    runs-on: novita-ubuntu-24.04
     steps:
       - name: Show runner
         working-directory: ${{ github.workspace }}

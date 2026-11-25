@@ -17,7 +17,7 @@ defaults:
 jobs:
   lint:
     name: eslint
-    runs-on: novita-scale-set
+    runs-on: novita-ubuntu-24.04
     steps:
       - name: Show runner
         working-directory: ${{ github.workspace }}
@@ -40,7 +40,7 @@ jobs:
 
   test:
     name: node --test
-    runs-on: novita-scale-set
+    runs-on: novita-ubuntu-24.04
     strategy:
       matrix:
         node-version: ["20", "22"]

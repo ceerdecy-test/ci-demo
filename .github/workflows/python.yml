@@ -17,7 +17,7 @@ defaults:
 jobs:
   lint:
     name: ruff
-    runs-on: novita-scale-set
+    runs-on: novita-ubuntu-24.04
     steps:
       - name: Show runner
         working-directory: ${{ github.workspace }}
@@ -38,7 +38,7 @@ jobs:
 
   test:
     name: pytest
-    runs-on: novita-scale-set
+    runs-on: novita-ubuntu-24.04
     strategy:
       matrix:
         python-version: ["3.10", "3.11", "3.12"]
